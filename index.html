@@ -1,0 +1,1217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bake-Me-Mine | Custom Cakes, Cupcakes & Cake Pops · Plymouth, MN</title>
+  <meta name="description" content="Bake-Me-Mine — custom cakes, cupcakes, and cake pops in Plymouth, MN. Handcrafted by Priyanka for birthdays, weddings, baby showers, and every celebration. 100% recommended on Facebook. Call (763) 732-2838." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --blush:     #E8A0B0;
+      --blush-dk:  #C47888;
+      --blush-lt:  #F0C0CC;
+      --mauve:     #B06880;
+      --peach:     #F4C4A0;
+      --peach-lt:  #FAE0CC;
+      --butter:    #F8E8B0;
+      --cream:     #FFFAF5;
+      --warm:      #F8F0E8;
+      --linen:     #F0E8DD;
+      --dark:      #2A2024;
+      --charcoal:  #3A3035;
+      --white:     #FFFFFF;
+      --mid:       #887880;
+      --taupe:     #B8A8A8;
+      --chocolate: #5C4040;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--cream);
+      color: var(--dark);
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 5%;
+      height: 68px;
+      background: rgba(42,32,36,0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(232,160,176,0.2);
+    }
+
+    .nav-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: var(--white);
+      text-decoration: none;
+      letter-spacing: 0.02em;
+    }
+
+    .nav-logo .accent { color: var(--blush-lt); }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+      align-items: center;
+    }
+
+    .nav-links a {
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.5);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--blush-lt); }
+
+    .nav-cta {
+      background: var(--mauve) !important;
+      color: var(--white) !important;
+      padding: 0.5rem 1.25rem;
+      border-radius: 6px;
+      font-weight: 600 !important;
+      transition: background 0.2s !important;
+    }
+
+    .nav-cta:hover { background: var(--blush-dk) !important; }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      overflow: hidden;
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 120px 6% 80px 8%;
+      background: var(--cream);
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(232,160,176,0.1);
+      border: 1px solid rgba(232,160,176,0.2);
+      border-radius: 50px;
+      padding: 0.4rem 1rem;
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--mauve);
+      margin-bottom: 2rem;
+      width: fit-content;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.4rem, 5vw, 3.6rem);
+      font-weight: 600;
+      line-height: 1.1;
+      color: var(--dark);
+      margin-bottom: 1.5rem;
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      color: var(--mauve);
+    }
+
+    .hero-desc {
+      font-size: 1rem;
+      color: var(--mid);
+      max-width: 420px;
+      line-height: 1.8;
+      margin-bottom: 2.5rem;
+      font-weight: 400;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--mauve);
+      color: var(--white);
+      padding: 0.9rem 2rem;
+      border: none;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .btn-primary:hover { background: var(--blush-dk); transform: translateY(-1px); }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      border: 1.5px solid var(--linen);
+      color: var(--dark);
+      padding: 0.9rem 2rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .btn-outline:hover { border-color: var(--mauve); color: var(--mauve); }
+
+    .hero-image {
+      background:
+        linear-gradient(180deg, rgba(232,160,176,0.08) 0%, rgba(42,32,36,0.1) 100%),
+        url('https://images.pexels.com/photos/1721934/pexels-photo-1721934.jpeg?auto=compress&cs=tinysrgb&w=900&h=1200&fit=crop') center/cover no-repeat;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 2.5rem;
+      margin-top: 3rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--linen);
+    }
+
+    .hero-stat-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--mauve);
+      line-height: 1;
+    }
+
+    .hero-stat-label {
+      font-size: 0.72rem;
+      color: var(--mid);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 500;
+      margin-top: 0.25rem;
+    }
+
+    /* ── SECTIONS ── */
+    section { padding: 6rem 5%; }
+
+    .label {
+      font-size: 0.65rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--mauve);
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+    }
+
+    .heading {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+      font-weight: 600;
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+      margin-bottom: 1rem;
+      color: var(--dark);
+    }
+
+    .heading em { font-style: italic; color: var(--mauve); }
+
+    .body-text {
+      font-size: 0.95rem;
+      color: var(--mid);
+      font-weight: 400;
+      line-height: 1.85;
+      max-width: 520px;
+    }
+
+    /* ── CREATIONS ── */
+    .creations {
+      background: var(--white);
+    }
+
+    .creations-header {
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto 3.5rem;
+    }
+
+    .creations-header .body-text { margin: 0 auto; }
+
+    .creations-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .creation-card {
+      border-radius: 14px;
+      overflow: hidden;
+      background: var(--cream);
+      border: 1px solid rgba(232,160,176,0.08);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .creation-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 40px rgba(42,32,36,0.08);
+    }
+
+    .creation-img {
+      width: 100%;
+      aspect-ratio: 4/3;
+      object-fit: cover;
+    }
+
+    .creation-body {
+      padding: 1.5rem;
+    }
+
+    .creation-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--dark);
+      margin-bottom: 0.4rem;
+    }
+
+    .creation-desc {
+      font-size: 0.82rem;
+      color: var(--mid);
+      line-height: 1.65;
+    }
+
+    .creation-tag {
+      display: inline-block;
+      margin-top: 0.75rem;
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--mauve);
+      background: rgba(232,160,176,0.1);
+      padding: 0.25rem 0.75rem;
+      border-radius: 50px;
+    }
+
+    /* ── OCCASIONS ── */
+    .occasions {
+      background: var(--dark);
+      color: var(--white);
+    }
+
+    .occasions-header {
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto 3.5rem;
+    }
+
+    .occasions-header .label { color: var(--peach); }
+    .occasions-header .heading { color: var(--white); }
+    .occasions-header .heading em { color: var(--peach); }
+    .occasions-header .body-text { color: rgba(255,255,255,0.45); margin: 0 auto; }
+
+    .occasions-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .occasion-card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 12px;
+      padding: 2rem 1.5rem;
+      text-align: center;
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .occasion-card:hover {
+      border-color: rgba(232,160,176,0.3);
+      background: rgba(232,160,176,0.04);
+    }
+
+    .occasion-icon { font-size: 2.2rem; margin-bottom: 1rem; }
+
+    .occasion-name {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--white);
+      margin-bottom: 0.4rem;
+    }
+
+    .occasion-desc {
+      font-size: 0.78rem;
+      color: rgba(255,255,255,0.4);
+      line-height: 1.6;
+    }
+
+    /* ── ABOUT ── */
+    .about {
+      background: var(--cream);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+
+    .about-image {
+      width: 100%;
+      aspect-ratio: 4/5;
+      border-radius: 14px;
+      background:
+        linear-gradient(160deg, rgba(232,160,176,0.1), rgba(244,196,160,0.08)),
+        url('https://images.pexels.com/photos/3992134/pexels-photo-3992134.jpeg?auto=compress&cs=tinysrgb&w=700&h=900&fit=crop') center/cover no-repeat;
+      position: relative;
+    }
+
+    .about-image::after {
+      content: '';
+      position: absolute;
+      bottom: -12px; right: -12px;
+      width: 60%;
+      height: 60%;
+      border: 2px solid var(--blush);
+      border-radius: 14px;
+      opacity: 0.15;
+      z-index: -1;
+    }
+
+    .about-perks {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+      margin-top: 2rem;
+    }
+
+    .about-perk {
+      padding: 1rem;
+      background: var(--white);
+      border-radius: 8px;
+      border-left: 3px solid var(--blush);
+    }
+
+    .about-perk-title {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--dark);
+      margin-bottom: 0.25rem;
+    }
+
+    .about-perk-text {
+      font-size: 0.78rem;
+      color: var(--mid);
+      font-weight: 400;
+      line-height: 1.5;
+    }
+
+    /* ── HOW TO ORDER ── */
+    .process {
+      background: var(--white);
+    }
+
+    .process-header {
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto 3.5rem;
+    }
+
+    .process-header .body-text { margin: 0 auto; }
+
+    .process-steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .process-step {
+      text-align: center;
+      position: relative;
+    }
+
+    .process-step-num {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: rgba(176,104,128,0.1);
+      color: var(--mauve);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1.25rem;
+      font-weight: 700;
+      font-size: 1.1rem;
+      font-family: 'Playfair Display', serif;
+    }
+
+    .process-step-title {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--dark);
+      margin-bottom: 0.4rem;
+    }
+
+    .process-step-desc {
+      font-size: 0.78rem;
+      color: var(--mid);
+      line-height: 1.6;
+    }
+
+    /* ── GALLERY ── */
+    .gallery {
+      background: var(--cream);
+    }
+
+    .gallery-header {
+      text-align: center;
+      max-width: 550px;
+      margin: 0 auto 3rem;
+    }
+
+    .gallery-header .body-text { margin: 0 auto; }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .gallery-item {
+      aspect-ratio: 1;
+      border-radius: 12px;
+      overflow: hidden;
+      position: relative;
+      cursor: pointer;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s;
+    }
+
+    .gallery-item:hover img { transform: scale(1.08); }
+
+    .gallery-item::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 50%, rgba(42,32,36,0.35) 100%);
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+
+    .gallery-item:hover::after { opacity: 1; }
+
+    .gallery-item:first-child {
+      grid-column: span 2;
+      grid-row: span 2;
+    }
+
+    /* ── REVIEWS ── */
+    .reviews {
+      background: var(--white);
+    }
+
+    .reviews-header {
+      text-align: center;
+      max-width: 550px;
+      margin: 0 auto 3rem;
+    }
+
+    .reviews-header .body-text { margin: 0 auto; }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .review-card {
+      background: var(--cream);
+      border-radius: 12px;
+      padding: 2rem;
+      border: 1px solid rgba(232,160,176,0.08);
+    }
+
+    .review-stars {
+      color: var(--peach);
+      font-size: 0.85rem;
+      margin-bottom: 1rem;
+      letter-spacing: 0.1em;
+    }
+
+    .review-text {
+      font-size: 0.88rem;
+      color: var(--dark);
+      line-height: 1.75;
+      font-weight: 400;
+      font-style: italic;
+      margin-bottom: 1.25rem;
+    }
+
+    .review-author {
+      font-size: 0.75rem;
+      color: var(--mid);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .review-source {
+      font-size: 0.68rem;
+      color: var(--taupe);
+      font-weight: 400;
+    }
+
+    /* ── CTA BANNER ── */
+    .cta-banner {
+      background: linear-gradient(135deg, var(--chocolate) 0%, var(--mauve) 60%, var(--blush) 100%);
+      text-align: center;
+      padding: 5rem 5%;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-banner::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 30% 50%, rgba(255,255,255,0.06), transparent 50%);
+    }
+
+    .cta-banner > * { position: relative; z-index: 1; }
+
+    .cta-banner .heading {
+      color: var(--white);
+      margin-bottom: 0.75rem;
+    }
+
+    .cta-banner .heading em { color: rgba(255,255,255,0.75); }
+
+    .cta-banner .body-text {
+      color: rgba(255,255,255,0.65);
+      margin: 0 auto 2.5rem;
+      max-width: 480px;
+    }
+
+    .cta-actions {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn-white {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--white);
+      color: var(--chocolate);
+      padding: 1rem 2.5rem;
+      border: none;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .btn-white:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+    }
+
+    .btn-ghost-white {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      border: 1.5px solid rgba(255,255,255,0.3);
+      color: var(--white);
+      padding: 1rem 2.5rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      transition: border-color 0.2s;
+    }
+
+    .btn-ghost-white:hover { border-color: rgba(255,255,255,0.7); }
+
+    /* ── CONTACT ── */
+    .contact {
+      background: var(--cream);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    .contact-info { padding-top: 0.5rem; }
+
+    .contact-methods {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .contact-method {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+    }
+
+    .contact-method-icon {
+      width: 40px;
+      height: 40px;
+      background: rgba(232,160,176,0.08);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .contact-method-label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--mid);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.15rem;
+    }
+
+    .contact-method-value {
+      font-size: 0.95rem;
+      color: var(--dark);
+      font-weight: 500;
+    }
+
+    .contact-method-value a {
+      color: var(--mauve);
+      text-decoration: none;
+    }
+
+    .contact-method-value a:hover { text-decoration: underline; }
+
+    .contact-social {
+      display: flex;
+      gap: 0.75rem;
+      margin-top: 2rem;
+    }
+
+    .social-link {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      background: var(--mauve);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: background 0.2s;
+    }
+
+    .social-link:hover { background: var(--blush-dk); }
+
+    .contact-form-area {
+      background: var(--white);
+      border-radius: 14px;
+      padding: 2.5rem;
+      border: 1px solid var(--linen);
+    }
+
+    .contact-form-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: var(--dark);
+      margin-bottom: 0.5rem;
+    }
+
+    .contact-form-desc {
+      font-size: 0.82rem;
+      color: var(--mid);
+      margin-bottom: 1.5rem;
+      line-height: 1.6;
+    }
+
+    .form-group {
+      margin-bottom: 1rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--dark);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.35rem;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.7rem 1rem;
+      border: 1px solid var(--linen);
+      border-radius: 8px;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.85rem;
+      color: var(--dark);
+      background: var(--cream);
+      transition: border-color 0.2s;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--blush);
+    }
+
+    .form-group textarea { resize: vertical; min-height: 80px; }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .btn-submit {
+      width: 100%;
+      background: var(--mauve);
+      color: var(--white);
+      padding: 0.85rem;
+      border: none;
+      border-radius: 8px;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+      transition: background 0.2s;
+      margin-top: 0.5rem;
+    }
+
+    .btn-submit:hover { background: var(--blush-dk); }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--dark);
+      color: rgba(255,255,255,0.4);
+      text-align: center;
+      padding: 2.5rem 5%;
+      font-size: 0.78rem;
+    }
+
+    footer a {
+      color: var(--blush-lt);
+      text-decoration: none;
+    }
+
+    footer a:hover { text-decoration: underline; }
+
+    /* ── MOBILE ── */
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; }
+      .hero-image { min-height: 50vh; }
+      .hero-content { padding: 100px 6% 60px; }
+      .hero-stats { gap: 1.5rem; }
+      .creations-grid { grid-template-columns: 1fr 1fr; }
+      .occasions-grid { grid-template-columns: 1fr 1fr; }
+      .about { grid-template-columns: 1fr; gap: 2.5rem; }
+      .about-image { max-height: 400px; }
+      .process-steps { grid-template-columns: 1fr 1fr; }
+      .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+      .gallery-item:first-child { grid-column: span 2; grid-row: span 1; }
+      .reviews-grid { grid-template-columns: 1fr; }
+      .contact { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+
+    @media (max-width: 600px) {
+      .hero-stats { flex-direction: column; gap: 1rem; }
+      .creations-grid { grid-template-columns: 1fr; }
+      .occasions-grid { grid-template-columns: 1fr; }
+      .process-steps { grid-template-columns: 1fr; }
+      .about-perks { grid-template-columns: 1fr; }
+      .gallery-grid { grid-template-columns: 1fr 1fr; }
+      .gallery-item:first-child { grid-column: span 1; }
+      .form-row { grid-template-columns: 1fr; }
+      .cta-actions { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#" class="nav-logo"><span class="accent">Bake-Me</span>-Mine</a>
+    <ul class="nav-links">
+      <li><a href="#creations">Creations</a></li>
+      <li><a href="#occasions">Occasions</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Order</a></li>
+      <li><a href="tel:7637322838" class="nav-cta">Order Now</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">&#127856; 100% Recommended on Facebook</div>
+      <h1>Custom Cakes Baked with <em>Love</em></h1>
+      <p class="hero-desc">Handcrafted custom cakes, cupcakes, and cake pops for every celebration. Made from scratch in Plymouth, MN by Priyanka with incredible attention to detail.</p>
+      <div class="hero-actions">
+        <a href="tel:7637322838" class="btn-primary">&#128222; (763) 732-2838</a>
+        <a href="#contact" class="btn-outline">Request a Quote</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="hero-stat-num">100%</div>
+          <div class="hero-stat-label">Recommend Rate</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">19+</div>
+          <div class="hero-stat-label">Facebook Reviews</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">&#10024;</div>
+          <div class="hero-stat-label">Custom Designs</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image"></div>
+  </section>
+
+  <!-- CREATIONS -->
+  <section class="creations" id="creations">
+    <div class="creations-header">
+      <p class="label">Our Creations</p>
+      <h2 class="heading">Handcrafted for <em>Your Celebration</em></h2>
+      <p class="body-text">Every creation is made from scratch with premium ingredients and designed to match your vision perfectly.</p>
+    </div>
+    <div class="creations-grid">
+      <div class="creation-card">
+        <img class="creation-img" src="https://images.pexels.com/photos/1721934/pexels-photo-1721934.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop" alt="Custom decorated cake" />
+        <div class="creation-body">
+          <div class="creation-name">Custom Cakes</div>
+          <p class="creation-desc">From whimsical kids' birthday cakes to elegant wedding tiers. Every cake is designed and decorated to bring your vision to life.</p>
+          <span class="creation-tag">Our Specialty</span>
+        </div>
+      </div>
+      <div class="creation-card">
+        <img class="creation-img" src="https://images.pexels.com/photos/1028714/pexels-photo-1028714.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop" alt="Decorated cupcakes" />
+        <div class="creation-body">
+          <div class="creation-name">Cupcakes</div>
+          <p class="creation-desc">Custom flavors and designs that match your event theme. Perfect for parties, showers, and corporate events. Available by the dozen.</p>
+          <span class="creation-tag">Fan Favorite</span>
+        </div>
+      </div>
+      <div class="creation-card">
+        <img class="creation-img" src="https://images.pexels.com/photos/6479554/pexels-photo-6479554.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop" alt="Cake pops on display" />
+        <div class="creation-body">
+          <div class="creation-name">Cake Pops & Cookies</div>
+          <p class="creation-desc">Bite-sized treats that make perfect party favors, dessert table additions, and sweet gifts. Custom decorated to match any theme.</p>
+          <span class="creation-tag">Party Perfect</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OCCASIONS -->
+  <section class="occasions" id="occasions">
+    <div class="occasions-header">
+      <p class="label">Perfect For</p>
+      <h2 class="heading">Every Celebration Deserves <em>Something Sweet</em></h2>
+      <p class="body-text">Whatever you're celebrating, we'll create something beautiful and delicious to make it unforgettable.</p>
+    </div>
+    <div class="occasions-grid">
+      <div class="occasion-card">
+        <div class="occasion-icon">&#127874;</div>
+        <div class="occasion-name">Birthdays</div>
+        <p class="occasion-desc">Themed cakes kids go crazy for and elegant designs adults love. Every age, every theme.</p>
+      </div>
+      <div class="occasion-card">
+        <div class="occasion-icon">&#128141;</div>
+        <div class="occasion-name">Weddings</div>
+        <p class="occasion-desc">Elegant tiered cakes, cupcake towers, and dessert displays crafted for your perfect day.</p>
+      </div>
+      <div class="occasion-card">
+        <div class="occasion-icon">&#128118;</div>
+        <div class="occasion-name">Baby Showers</div>
+        <p class="occasion-desc">Sweet, whimsical designs to welcome the newest arrival. Gender reveals, too!</p>
+      </div>
+      <div class="occasion-card">
+        <div class="occasion-icon">&#128188;</div>
+        <div class="occasion-name">Corporate Events</div>
+        <p class="occasion-desc">Branded treats, office celebrations, and client gifts that make an impression.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-image"></div>
+    <div>
+      <p class="label">Meet Priyanka</p>
+      <h2 class="heading">Baked from the Heart, <em>Designed with Love</em></h2>
+      <p class="body-text">Bake-Me-Mine is the passion project of Priyanka, a Plymouth-based baker who believes every celebration deserves a show-stopping centerpiece. What started as baking for family and friends grew into a thriving custom bakery.</p>
+      <p class="body-text" style="margin-top:1rem;">Every cake, cupcake, and cake pop is handcrafted from scratch with premium ingredients. Priyanka works directly with you to understand your vision, your theme, and your flavor preferences -- then brings it all to life with incredible attention to detail.</p>
+      <div class="about-perks">
+        <div class="about-perk">
+          <div class="about-perk-title">Made from Scratch</div>
+          <div class="about-perk-text">Premium ingredients, no mixes -- real butter, real vanilla, real love</div>
+        </div>
+        <div class="about-perk">
+          <div class="about-perk-title">Custom Designs</div>
+          <div class="about-perk-text">Every creation is uniquely designed to match your celebration</div>
+        </div>
+        <div class="about-perk">
+          <div class="about-perk-title">100% Recommended</div>
+          <div class="about-perk-text">Every single Facebook reviewer recommends Bake-Me-Mine</div>
+        </div>
+        <div class="about-perk">
+          <div class="about-perk-title">Serving Plymouth & Beyond</div>
+          <div class="about-perk-text">Plymouth, Maple Grove, and the Twin Cities west metro</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW TO ORDER -->
+  <section class="process">
+    <div class="process-header">
+      <p class="label">How to Order</p>
+      <h2 class="heading">From Idea to <em>Delicious Reality</em></h2>
+      <p class="body-text">Ordering your custom creation is simple. Here's how it works.</p>
+    </div>
+    <div class="process-steps">
+      <div class="process-step">
+        <div class="process-step-num">1</div>
+        <div class="process-step-title">Share Your Vision</div>
+        <p class="process-step-desc">Call, email, or fill out the form with your event details, theme, and flavor ideas.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-step-num">2</div>
+        <div class="process-step-title">Get a Quote</div>
+        <p class="process-step-desc">Priyanka will get back to you with a custom quote based on your design, size, and details.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-step-num">3</div>
+        <div class="process-step-title">We Bake It</div>
+        <p class="process-step-desc">Your creation is handcrafted from scratch with premium ingredients and meticulous detail.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-step-num">4</div>
+        <div class="process-step-title">Enjoy!</div>
+        <p class="process-step-desc">Pick up your finished creation and watch the smiles when everyone sees (and tastes!) it.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="gallery-header">
+      <p class="label">Gallery</p>
+      <h2 class="heading">A Taste of Our <em>Sweet Creations</em></h2>
+      <p class="body-text">From character cakes to elegant tiers, every creation is a work of art.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="https://images.pexels.com/photos/1721934/pexels-photo-1721934.jpeg?auto=compress&cs=tinysrgb&w=800&h=800&fit=crop" alt="Beautiful custom cake" />
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.pexels.com/photos/1028714/pexels-photo-1028714.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop" alt="Custom cupcakes" />
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.pexels.com/photos/1857157/pexels-photo-1857157.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop" alt="Wedding cake detail" />
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.pexels.com/photos/6479554/pexels-photo-6479554.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop" alt="Cake pops" />
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.pexels.com/photos/2067436/pexels-photo-2067436.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop" alt="Birthday celebration cake" />
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews" id="reviews">
+    <div class="reviews-header">
+      <p class="label">Reviews</p>
+      <h2 class="heading">What Our Customers <em>Are Saying</em></h2>
+      <p class="body-text">100% recommendation rate on Facebook. Every creation gets rave reviews.</p>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">"Priyanka did an amazing job on our cake! The whimsical design was exactly what we wanted and the attention to detail was incredible. It tasted even better than it looked!"</p>
+        <div class="review-author">Happy Customer</div>
+        <div class="review-source">Facebook</div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">"The cake was moist, perfectly sweet, and absolutely beautiful. Our guests couldn't stop talking about it. Will definitely be ordering again for every celebration!"</p>
+        <div class="review-author">Repeat Customer</div>
+        <div class="review-source">Facebook</div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">"Incredible attention to detail on our themed birthday cake. The kids went absolutely crazy for it. Priyanka is so talented and wonderful to work with."</p>
+        <div class="review-author">Birthday Party Parent</div>
+        <div class="review-source">Facebook</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <div class="cta-banner">
+    <h2 class="heading">Ready to Order Your <em>Custom Creation?</em></h2>
+    <p class="body-text">Every celebration deserves something handcrafted and unforgettable. Let's make it happen.</p>
+    <div class="cta-actions">
+      <a href="tel:7637322838" class="btn-white">&#128222; Call (763) 732-2838</a>
+      <a href="mailto:bakememine.mn@gmail.com" class="btn-ghost-white">&#128231; Email for a Quote</a>
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-info">
+      <p class="label">Get in Touch</p>
+      <h2 class="heading">Let's Create Something <em>Sweet</em></h2>
+      <p class="body-text">Have a celebration coming up? Reach out with your ideas and we'll make it delicious.</p>
+      <div class="contact-methods">
+        <div class="contact-method">
+          <div class="contact-method-icon">&#128222;</div>
+          <div>
+            <div class="contact-method-label">Phone</div>
+            <div class="contact-method-value"><a href="tel:7637322838">(763) 732-2838</a></div>
+          </div>
+        </div>
+        <div class="contact-method">
+          <div class="contact-method-icon">&#128231;</div>
+          <div>
+            <div class="contact-method-label">Email</div>
+            <div class="contact-method-value"><a href="mailto:bakememine.mn@gmail.com">bakememine.mn@gmail.com</a></div>
+          </div>
+        </div>
+        <div class="contact-method">
+          <div class="contact-method-icon">&#128205;</div>
+          <div>
+            <div class="contact-method-label">Location</div>
+            <div class="contact-method-value">Plymouth, MN<br><span style="font-size:0.78rem;color:var(--mid);font-weight:400;">Serving Plymouth, Maple Grove & west metro</span></div>
+          </div>
+        </div>
+        <div class="contact-method">
+          <div class="contact-method-icon">&#128197;</div>
+          <div>
+            <div class="contact-method-label">Lead Time</div>
+            <div class="contact-method-value">Book 2-3 weeks in advance<br><span style="font-size:0.78rem;color:var(--mid);font-weight:400;">Rush orders subject to availability</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-social">
+        <a href="https://www.facebook.com/bakememine/" class="social-link" aria-label="Facebook">f</a>
+        <a href="https://www.instagram.com/bakememine/" class="social-link" aria-label="Instagram">&#9679;</a>
+      </div>
+    </div>
+    <div class="contact-form-area">
+      <div class="contact-form-title">Request a Quote</div>
+      <p class="contact-form-desc">Tell us about your celebration and we'll get back to you with a custom quote.</p>
+      <form>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" placeholder="Full name" />
+          </div>
+          <div class="form-group">
+            <label>Phone or Email</label>
+            <input type="text" placeholder="Best way to reach you" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Event Date</label>
+            <input type="date" />
+          </div>
+          <div class="form-group">
+            <label>What Do You Need?</label>
+            <select>
+              <option>Custom Cake</option>
+              <option>Cupcakes</option>
+              <option>Cake Pops</option>
+              <option>Cookies</option>
+              <option>Multiple Items</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Tell Us About Your Vision</label>
+          <textarea placeholder="Theme, flavors, serving size, design ideas..."></textarea>
+        </div>
+        <button type="submit" class="btn-submit">Send Quote Request</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 Bake-Me-Mine. All rights reserved. &nbsp;|&nbsp; Plymouth, MN &nbsp;|&nbsp; <a href="tel:7637322838">(763) 732-2838</a> &nbsp;|&nbsp; <a href="mailto:bakememine.mn@gmail.com">bakememine.mn@gmail.com</a></p>
+    <p style="margin-top:0.5rem; font-size:0.7rem; opacity:0.5;">Website designed by <a href="#">Sheridan Skala Design</a></p>
+  </footer>
+
+</body>
+</html>
